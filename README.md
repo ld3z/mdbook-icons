@@ -1,6 +1,8 @@
 # mdbook-icons
 
-[![crates.io downloads](https://img.shields.io/crates/d/mdbook-icons?style=for-the-badge&logo=rust)](https://crates.io/crates/mdbook-icons)
+![GitHub Stars](https://www.shieldcn.dev/github/stars/ld3z/mdbook-icons.svg?variant=secondary&size=sm&font=geist)
+[![crates.io downloads](https://shieldcn.dev/crates/d/mdbook-icons.svg?variant=branded)](https://crates.io/crates/mdbook-icons)
+![License](https://www.shieldcn.dev/github/license/ld3z/mdbook-icons.svg?variant=ghost&size=sm&font=geist)
 
 Turn Iconify shortcodes (e.g. `:mdi-home:`, `:twemoji-glowing-star:`) into inline SVGs in mdBook.
 
